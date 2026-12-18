@@ -17,10 +17,11 @@ I’m a web developer focused on building clean, accessible, and responsive web 
 - VS Code, Chrome DevTools
 
 ## Projects
-I build beginner-to-intermediate projects to practice concepts and demonstrate what I’ve learned. Here are a couple of projects I’m working on:
+I build beginner-to-intermediate projects to practice concepts and demonstrate what I’ve learned. Here are three projects I’m working on:
 
-- Reading Bliss — A simple reading-tracker web app to log books, track progress, and keep notes. (https://github.com/nimisha-527/reading-bliss)
-- create-webapp-kit — A starter kit/CLI to scaffold React + Node boilerplate projects quickly, with recommended tooling and deployment scripts. (https://github.com/nimisha-527/create-webapp-kit)
+- Reading Bliss — A simple reading-tracker web app to log books, track progress, and keep notes. [GitHub](https://github.com/nimisha-527/reading-bliss) · [Live](https://reading-bliss.onrender.com/)
+- create-webapp-kit — A starter kit/CLI to scaffold React + Node boilerplate projects quickly, with recommended tooling and deployment scripts. [GitHub](https://github.com/nimisha-527/create-webapp-kit) · [npm package](https://www.npmjs.com/package/create-webapp-kit)
+- Fresher Friend — [Live](https://fresher-friend-client.onrender.com/)
 
 ## Let's Connect
 - LinkedIn: https://www.linkedin.com/in/nimisha-jain-1405a931b/
