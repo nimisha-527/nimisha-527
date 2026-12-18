@@ -1,32 +1,30 @@
-# Hi, I’m Nimisha 👋
+# Hi, I'm Nimisha 👋
 
-I’m a web developer focused on building clean, accessible, and responsive web applications. I’m currently learning the MERN (MongoDB, Express, React, Node.js) stack and creating projects to strengthen both frontend and backend skills.
+Web developer, curious builder, and occasional bug whisperer. I like making clean, accessible, responsive apps—and figuring out why they worked perfectly right before I hit save.
 
-## About Me
-- 👩‍💻 Passionate about web development and continuous learning  
-- 🌱 Currently learning: Agentic AI, GenAI, MERN stack, REST APIs, authentication, and deployment  
-- 🎯 Goals: Build full-stack projects by integrating AI models, improve UI/UX, and contribute to open-source
+## A little about me
 
-## Tech & Tools
-- JavaScript (ES6+), HTML, CSS,
-- TypeScript
-- Vue
-- React
-- Node.js, Express
-- MongoDB
-- Git & GitHub
-- VS Code, Chrome DevTools,
-- LLM
-- Google Gemini API
+- 👩‍💻 Building my way through the web, one feature (and Stack Overflow tab) at a time
+- 🌱 Exploring Agentic AI, GenAI, the MERN stack, REST APIs, authentication, and deployment
+- 🎯 Working toward full-stack projects with AI integrations, thoughtful UX, and maybe fewer “why is this undefined?” moments
+- 🧪 Strong believer that every bug is just an unrequested feature with confidence
 
-## Projects
-I build beginner-to-intermediate projects to practice concepts and demonstrate what I’ve learned. Here are three projects I’m working on:
+## My tech toolbox 🧰
 
-- Reading Bliss — A simple reading-tracker web app to log books, track progress, and keep notes. [GitHub](https://github.com/nimisha-527/reading-bliss) · [Live](https://reading-bliss.onrender.com/)
-- create-webapp-kit — A starter kit/CLI to scaffold React + Node boilerplate projects quickly, with recommended tooling and deployment scripts. [GitHub](https://github.com/nimisha-527/create-webapp-kit) · [npm package](https://www.npmjs.com/package/create-webapp-kit)
-- Fresher Friend — Helps students and freshers find genuine entry-level jobs with clear pay, skills, work mode, location, and role type—plus search, filter, sort, pagination, and saving. The server fetches job posts, uses Gemini AI to classify roles and spot fresher eligibility, and saves clean, structured listings in MongoDB for fast, easy browsing. [GitHub](https://github.com/nimisha-527/fresher-friend) [Live](https://fresher-friend-client.onrender.com/)
+- **Languages & web:** JavaScript (ES6+), TypeScript, HTML, CSS
+- **Frontend:** React, Vue
+- **Backend & data:** Node.js, Express, MongoDB
+- **AI:** LLMs, Google Gemini API
+- **Daily companions:** Git, GitHub, VS Code, Chrome DevTools (and the console, obviously)
 
-## Let's Connect
-- LinkedIn: https://www.linkedin.com/in/nimisha-jain-1405a931b/
+## Things I've built 🚀
 
-Thanks for visiting my profile — I’m always open to collaboration and feedback! 🚀
+- **Reading Bliss** — A reading tracker for logging books, keeping notes, and tracking progress. Because “I’ll remember where I left off” is not a reliable database. [GitHub](https://github.com/nimisha-527/reading-bliss) · [Live app](https://reading-bliss.onrender.com/)
+- **create-webapp-kit** — A CLI starter kit for scaffolding React + Node projects with recommended tooling and deployment scripts. Less setup yak-shaving, more building. [GitHub](https://github.com/nimisha-527/create-webapp-kit) · [npm package](https://www.npmjs.com/package/create-webapp-kit)
+- **Fresher Friend** — Helps students and freshers find genuine entry-level jobs, with clear details, search, filters, sorting, pagination, and saved listings. The server fetches posts, asks Gemini AI to classify roles and check fresher eligibility, then stores structured listings in MongoDB—basically a tiny job-hunting assistant that doesn't steal your snacks. [GitHub](https://github.com/nimisha-527/fresher-friend) · [Live app](https://fresher-friend-client.onrender.com/)
+
+## Say hello 👋
+
+- [LinkedIn](https://www.linkedin.com/in/nimisha-jain-1405a931b/)
+
+Thanks for stopping by! I'm always up for collaboration, feedback, and discussing whether semicolons are a personality trait. 🚀
